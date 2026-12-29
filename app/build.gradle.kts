@@ -1,8 +1,8 @@
 plugins { id("com.android.application"); id("org.jetbrains.kotlin.android"); id("org.jetbrains.kotlin.plugin.compose") }
 android {
- namespace = "com.aly.elevenvoicestudio"
+ namespace = "com.datavault.app"
  compileSdk = 35
- defaultConfig { applicationId = "com.aly.elevenvoicestudio"; minSdk = 26; targetSdk = 35; versionCode = 1; versionName = "1.0" }
+ defaultConfig { applicationId = "com.datavault.app"; minSdk = 26; targetSdk = 35; versionCode = 1; versionName = "1.0.0" }
  buildFeatures { compose = true }
  compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
  kotlinOptions { jvmTarget = "17" }
@@ -14,7 +14,5 @@ dependencies {
  implementation("androidx.compose.ui:ui-tooling-preview")
  implementation("androidx.compose.material3:material3")
  implementation("androidx.compose.material:material-icons-extended")
- implementation("com.squareup.okhttp3:okhttp:4.12.0")
- implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
  debugImplementation("androidx.compose.ui:ui-tooling")
 }

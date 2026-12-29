@@ -1,4 +1,9 @@
-# Eleven Voice Studio
-Native Android text-to-speech app using your own ElevenLabs API key. Includes encrypted on-device key storage, API test, account voice list, custom Voice ID, MP3 generation/playback and save to Music/Eleven Voice Studio.
+# DataVault Android App
 
-Build with Android Studio, JDK 17+, Android SDK 35 and Gradle 8.9+. GitHub Actions builds a debug APK on every push; download it under Actions > workflow run > Artifacts. Keep your API key private; generation may consume plan credits.
+Kotlin + Jetpack Compose mobile data usage dashboard.
+
+Features: live device network speed, download/upload rates, device traffic counters, monitoring controls, Saved Data Bank placeholder, navigation and history/settings entry points.
+
+Important: Android apps cannot save unused SIM quota and recreate it as reusable internet. Carrier-side rollover support is required. The current usage counter is device traffic since boot, not the operator billing-cycle balance. Carrier-specific balance and rollover require an authorized operator integration.
+
+Build with Android Studio or run gradle assembleDebug. Application ID: com.datavault.app.
